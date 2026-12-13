@@ -1,0 +1,11 @@
+file	label	verdict(non-strict)	leak_kinds	revisions	info_entries
+bad_black_highlight_annot.pdf	bad	FAIL	text_under_highlight_annotation	1	7
+bad_black_square_annot.pdf	bad	FAIL	text_under_square_annotation	1	7
+bad_box_then_black_text.pdf	bad	FAIL	text_under_black_box	1	7
+bad_metadata_and_revision.pdf	bad	PASS		2	7
+bad_ocr_layer_under_box.pdf	bad	FAIL	text_under_black_box	1	7
+bad_text_then_box.pdf	bad	FAIL	text_under_black_box	1	7
+bad_unapplied_redact_annot.pdf	bad	FAIL	unapplied_redact_annotation	1	7
+bad_whiteout_box.pdf	bad	FAIL	text_under_opaque_shape	1	7
+ok_text_removed.pdf	clean	PASS		1	7
+ok_white_label_on_box.pdf	clean	PASS		1	7

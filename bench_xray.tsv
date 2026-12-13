@@ -1,0 +1,28 @@
+file	label	redactcheck	leaked_text
+bad_cross_hatched_redactions.pdf	bad	bad	November 2019; a; number of; accounts and devices not belonging to th; multiple individuals, including; (11/04/19); (11/04/19); an email; account believed to be
+hidden_text_on_visible_text.pdf	bad	clean	
+multi_line_redaction_ok.pdf	clean	clean	
+no_bad_redactions.2.1.pdf	clean	clean	
+no_bad_redactions.3.1.pdf	clean	clean	
+no_bad_redactions.3.2.pdf	clean	clean	
+no_bad_redactions.4.1.pdf	clean	clean	
+no_bad_redactions.5.5.pdf	clean	clean	
+no_bad_redactions.6.2.pdf	clean	clean	
+no_bad_redactions.7.1.pdf	clean	clean	
+no_bad_redactions.8.1.pdf	clean	bad	03/23/2019; 03/23/2019; 03/23/201; 03/23/2019; 03/23/2019; 03/23/2019; 03/23/2019; 03/23/2019
+ok_words.pdf	clean	clean	
+partial_intersections_ok.pdf	clean	clean	
+rect_ordering_0.8.pdf	clean	clean	
+rect_ordering_1.23.pdf	clean	clean	
+rect_ordering_2.1.pdf	clean	clean	
+rect_ordering_3.20.pdf	clean	clean	
+rect_ordering_4.1.pdf	clean	clean	
+rect_ordering_5.2.pdf	clean	clean	
+rect_ordering_6.19.pdf	clean	clean	
+rectangles_no.pdf	clean	clean	
+rectangles_yes.pdf	bad	bad	"No"; "Yes", but did not disclose all relevant; "No"
+rectangles_yes_2.pdf	bad	bad	def
+unfilled_rect.pdf	clean	clean	
+whitespace_redaction_with_comma.pdf	clean	clean	
+whitespace_redactions.pdf	clean	clean	
+whitespace_redactions_2.pdf	clean	clean	
